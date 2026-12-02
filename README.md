@@ -1,70 +1,18 @@
-# 👋 Hello! I'm Mohamed Khaled
+# 💫 About Me:
+🚀 About Me<br>I'm an AI & Machine Learning Developer passionate about building intelligent applications and solving real-world problems through Artificial Intelligence.<br><br>I enjoy combining machine learning, Generative AI, and software engineering to transform ideas into practical, scalable solutions.<br><br>🔭 Currently working on AI-powered applications and intelligent automation.<br>🌱 Exploring Generative AI, RAG, Agentic AI, and Multi-Agent Systems.<br>🤖 Interested in LLMs, Computer Vision, and AI Engineering.<br>👯 Open to collaborating on AI, Machine Learning, and Open-Source projects.<br>💬 Feel free to connect and discuss Python, AI, RAG, and Intelligent Systems.
 
-\<p align="center">   \<a href="[https://github.com/mohamedkhaled2004713](https://github.com/mohamedkhaled2004713)">     \<img src="[https://capsule-render.vercel.app/api?type=transparent&fontColor=1f9c8f&fontSize=54&height=90&width=890&text=Hello!%20I](https://capsule-render.vercel.app/api?type=transparent\&fontColor=1f9c8f\&fontSize=54\&height=90\&width=890\&text=Hello!%20I)'m%20Mohamed%20Khaled" alt="Hello, I'm Mohamed Khaled" />   \</a> \</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=655&height=44&lines=AI+%26+Machine+Learning+Developer;Generative+AI+%26+Agentic+AI+Enthusiast;Building+Practical+AI+Solutions](https://readme-typing-svg.demolab.com?font=Caveat\&weight=600\&size=26\&pause=1000\&color=2f81f7\&center=true\&vCenter=true\&width=655\&height=44\&lines=AI+%26+Machine+Learning+Developer;Generative+AI+%26+Agentic+AI+Enthusiast;Building+Practical+AI+Solutions)" alt="Typing headlines" /> \</p>
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/_muhvmedkhvled?avpt=MXB5MHowbGZsMTQ2dA%3D%3D&utm_source=qr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mohamed-khaled-96938532b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohamedkhaled2004713@gmail.com) 
 
----
-
-### 🚀 About Me
-
-I'm an **AI & Machine Learning Developer** passionate about building intelligent applications and solving real-world problems through Artificial Intelligence.
-
-I enjoy combining machine learning, Generative AI, and software engineering to transform ideas into practical, scalable solutions.
-
-- 🔭 Currently working on **AI-powered applications and intelligent automation**.
-- 🌱 Exploring **Generative AI, RAG, Agentic AI, and Multi-Agent Systems**.
-- 🤖 Interested in **LLMs, Computer Vision, and AI Engineering**.
-- 👯 Open to collaborating on **AI, Machine Learning, and Open-Source projects**.
-- 💬 Feel free to connect and discuss **Python, AI, RAG, and Intelligent Systems**.
-
-### 🛠️ Tech Stack
-
-**Programming Languages & Databases**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,cs,js,sql,mysql,postgres,mongodb](https://skillicons.dev/icons?i=python,cpp,cs,js,sql,mysql,postgres,mongodb)" />
-\</p>
-
-**AI, Machine Learning & Data Science**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv)" />
-\</p>
-
-**Generative AI & Intelligent Systems**
-
-\<p>   ![Generative AI]\([https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge))   ![RAG]\([https://img.shields.io/badge/RAG-1F9C8F?style=for-the-badge](https://img.shields.io/badge/RAG-1F9C8F?style=for-the-badge))   ![LangChain]\([https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge))   ![LangGraph]\([https://img.shields.io/badge/LangGraph-2F81F7?style=for-the-badge](https://img.shields.io/badge/LangGraph-2F81F7?style=for-the-badge))   ![Agentic AI]\([https://img.shields.io/badge/Agentic_AI-7B61FF?style=for-the-badge](https://img.shields.io/badge/Agentic_AI-7B61FF?style=for-the-badge))   ![LLMs]\([https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge](https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge)) \</p>
-
-**Backend, Cloud & Development Tools**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,laravel,docker,aws,gcp,git,github,linux,vscode,figma](https://skillicons.dev/icons?i=fastapi,laravel,docker,aws,gcp,git,github,linux,vscode,figma)" />
-\</p>
-
-### 🔗 Connect With Me
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/mohamed-khaled-96938532b/](https://www.linkedin.com/in/mohamed-khaled-96938532b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/\_muhvmedkhvled/](https://www.instagram.com/_muhvmedkhvled/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://mohamedkhaled2004713.github.io/portfolio-site/](https://mohamedkhaled2004713.github.io/portfolio-site/)">     \<img src="[https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="mailto\:mohamedkhaled2004713\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
-### 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=mohamedkhaled2004713&show_icons=true&theme=tokyonight&title_color=1f9c8f&icon_color=1f9c8f&hide_border=true](https://github-readme-stats.vercel.app/api?username=mohamedkhaled2004713\&show_icons=true\&theme=tokyonight\&title_color=1f9c8f\&icon_color=1f9c8f\&hide_border=true)" alt="GitHub Statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedkhaled2004713&layout=compact&theme=tokyonight&title_color=1f9c8f&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedkhaled2004713\&layout=compact\&theme=tokyonight\&title_color=1f9c8f\&hide_border=true\&langs_count=8)" alt="Most Used Languages" />
-\</p>
-
-### 📈 Contribution Activity
-
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=mohamedkhaled2004713&bg_color=0d1117&color=1f9c8f&line=1f9c8f&point=c9d1d9&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=mohamedkhaled2004713\&bg_color=0d1117\&color=1f9c8f\&line=1f9c8f\&point=c9d1d9\&area=true\&hide_border=true)" alt="GitHub Contribution Graph" />
-\</p>
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=mohamed khaled&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=mohamed khaled&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=mohamed khaled&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=mohamed khaled&icon=0&color=0)](https://visitcount.itsvg.in)
 
-\<p align="center">
-&#x20; \<b>Building intelligent solutions, one project at a time. 🚀\</b>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
